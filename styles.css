@@ -95,15 +95,40 @@ header.site a {
   color: var(--muted);
 }
 
-.badge {
-  display: inline-block;
-  margin-top: 10px;
-  padding: 4px 12px;
-  border-radius: 12px;
-  font-size: 0.85rem;
+.card .free {
+  color: var(--text);
   font-weight: 700;
-  color: #0d0e33;
-  background: var(--gold);
+}
+
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin-top: 8px;
+}
+
+.stores a {
+  display: block;
+  line-height: 0;
+  border-radius: 8px;
+}
+
+.stores a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Google's badge has clear space built in, so it is drawn larger to match Apple's height. */
+.stores img {
+  width: auto;
+  height: 40px;
+  border-radius: 0;
+}
+
+.stores a + a img {
+  height: 60px;
+  margin: -10px -10px -10px -2px;
 }
 
 .doc {
@@ -135,5 +160,9 @@ footer {
   .card {
     flex-direction: column;
     text-align: center;
+  }
+
+  .stores {
+    justify-content: center;
   }
 }
